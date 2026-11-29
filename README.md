@@ -38,3 +38,30 @@ To develop practical data analytics skills by working on real-world business dat
 ---
 
 Intern: Kartik Kumar Dwivedi
+
+
+Completed Project – Software Sales Analysis
+
+Project Tool: Microsoft Power BI
+
+Dataset: Software Sales Dataset (1000 Records)
+
+Key Performance Indicators
+
+- Total Revenue
+- Total Profit
+- Total Units
+- Total Orders
+- Profit Margin
+
+Dashboard Visualizations
+
+- Monthly Revenue Analysis
+- Revenue by Product
+- Revenue by License Type
+- Profit by Region
+- Profit by Customer Type
+
+Files: Excel Dataset and Power BI Dashboard
+
+Created by: Kartik Kumar Dwivedi
